@@ -41,7 +41,7 @@ export default function Footer() {
           </ul>
 
           <p className="font-mono text-xs text-[var(--text-muted)]">
-            © {year} · built with React &amp; Tailwind
+            © {year} · built with React &amp; TAILWIND
           </p>
         </div>
       </Reveal>
